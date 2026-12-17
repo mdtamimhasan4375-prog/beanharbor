@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reset password — BeanHarbor</title><meta name="description" content="Reset your Harbor Club password.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="forgot">
+<div id="site-header"></div>
+
+<section class="pagehero"><div class="wrap"><form class="formcard" id="auth-form">
+<span class="chip">Harbor Club</span><h2 style="margin-top:.6rem">Reset your password</h2><p class="meta">Enter your account email and choose a new password.</p>
+<div class="field"><label>Email</label><input name="email" type="email" required placeholder="you@example.com"></div>
+<div class="field"><label>New password</label><input name="password" type="password" required placeholder="At least 8 characters"></div>
+<div class="field"><label>Confirm new password</label><input name="confirm" type="password" required placeholder="Repeat password"></div>
+<div class="err" id="auth-err"></div>
+<button class="btn" type="submit" style="width:100%">Update password</button>
+<p class="meta" style="text-align:center"><a href="login.html" style="color:var(--acc);font-weight:800">Back to sign in</a></p>
+</form></div></section>
+
+<div id="site-footer"></div>
+<div class="modal" id="modal"><div class="box" id="modal-box"></div></div><div id="toast"></div>
+<script src="app.js"></script></body></html>

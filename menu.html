@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Menu & Order Ahead — BeanHarbor</title><meta name="description" content="Full BeanHarbor menu: espresso, brewed coffee, cold drinks, tea and kitchen. Customise size, milk and shots, order for pickup or delivery.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="menu">
+<div id="site-header"></div>
+
+<section class="pagehero"><div class="wrap"><span class="chip">Menu</span><h1 style="font-size:clamp(2rem,5vw,3.4rem)">Order ahead, skip the line.</h1>
+<p class="lead">Every drink is made to order at your chosen café. Customise size, milk, sweetness and shots — prices update as you build your cup.</p>
+<div class="toolbar"><input id="menu-q" placeholder="Search drinks & food…" aria-label="Search menu">
+<select id="menu-diet" aria-label="Dietary filter"><option value="">All diets</option><option>Vegan</option><option>Vegetarian</option><option>Gluten-free</option></select>
+<select id="menu-sort" aria-label="Sort menu"><option value="popular">Most popular</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="rating">Top rated</option><option value="name">Name A–Z</option></select></div>
+<div class="filters" id="menu-cats"></div><p class="meta" id="menu-count"></p>
+<div class="grid" id="menu-grid"></div>
+<div class="tile mt"><h3>Good to know</h3><p class="meta">Oat and almond milk +$0.60 · extra shot +$0.80 · large +$0.90. Harbor Club members get free filter refills in café and double points every Tuesday. Promo codes: HARBOR10 for 10% off.</p></div>
+</div></section>
+
+<div id="site-footer"></div>
+<div class="modal" id="modal"><div class="box" id="modal-box"></div></div><div id="toast"></div>
+<script src="app.js"></script></body></html>

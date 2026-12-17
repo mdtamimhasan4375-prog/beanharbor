@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Join Harbor Club — BeanHarbor</title><meta name="description" content="Create a free Harbor Club account: 25 bonus points on your first order, double points Tuesdays, free birthday drink.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="signup">
+<div id="site-header"></div>
+
+<section class="pagehero"><div class="wrap"><form class="formcard" id="auth-form">
+<span class="chip">Harbor Club</span><h2 style="margin-top:.6rem">Join free, sip smarter</h2><p class="meta">25 bonus points on your first order. No card required.</p>
+<div class="field"><label>Full name</label><input name="name" required placeholder="Your name"></div>
+<div class="field"><label>Email</label><input name="email" type="email" required placeholder="you@example.com"></div>
+<div class="field"><label>Phone (for pickup texts)</label><input name="phone" placeholder="+1 ..."></div>
+<div class="field"><label>Password</label><input name="password" type="password" required placeholder="At least 8 characters"></div>
+<div class="field"><label>Confirm password</label><input name="confirm" type="password" required placeholder="Repeat password"></div>
+<div class="err" id="auth-err"></div>
+<button class="btn" type="submit" style="width:100%">Create my account</button>
+<p class="meta" style="text-align:center">Already a member? <a href="login.html" style="color:var(--acc);font-weight:800">Sign in</a></p>
+</form></div></section>
+
+<div id="site-footer"></div>
+<div class="modal" id="modal"><div class="box" id="modal-box"></div></div><div id="toast"></div>
+<script src="app.js"></script></body></html>

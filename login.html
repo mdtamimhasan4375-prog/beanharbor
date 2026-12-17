@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign in — BeanHarbor</title><meta name="description" content="Sign in to your Harbor Club account to see points, orders, subscriptions and favourites.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="login">
+<div id="site-header"></div>
+
+<section class="pagehero"><div class="wrap"><form class="formcard" id="auth-form">
+<span class="chip">Harbor Club</span><h2 style="margin-top:.6rem">Welcome back</h2><p class="meta">Sign in for points, orders and one-tap reordering.</p>
+<div class="field"><label>Email</label><input name="email" type="email" required placeholder="you@example.com"></div>
+<div class="field"><label>Password</label><input name="password" type="password" required placeholder="Your password"></div>
+<div class="err" id="auth-err"></div>
+<button class="btn" type="submit" style="width:100%">Sign in</button>
+<p class="meta" style="text-align:center">New to BeanHarbor? <a href="signup.html" style="color:var(--acc);font-weight:800">Join Harbor Club free</a><br><a href="forgot.html" style="color:var(--acc);font-weight:700">Forgot your password?</a></p>
+</form></div></section>
+
+<div id="site-footer"></div>
+<div class="modal" id="modal"><div class="box" id="modal-box"></div></div><div id="toast"></div>
+<script src="app.js"></script></body></html>

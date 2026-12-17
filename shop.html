@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beans, Subscriptions & Gift Cards — BeanHarbor</title><meta name="description" content="Buy BeanHarbor whole-bean coffee roasted this week, subscribe and save 15%, or send a BeanHarbor gift card.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="shop">
+<div id="site-header"></div>
+
+<section class="pagehero"><div class="wrap"><span class="chip">Beans & gifts</span><h1 style="font-size:clamp(2rem,5vw,3.4rem)">Take the harbor home.</h1>
+<p class="lead">250 g whole-bean bags roasted this week at Pier 9. Subscribe for 15% off every delivery — pause or cancel anytime.</p>
+<div class="grid" id="bean-grid"></div>
+<div class="split mt" style="margin-top:3rem"><img src="images/1695052.jpg" alt="Freshly roasted BeanHarbor coffee beans">
+<div class="tile"><h2>BeanHarbor gift cards</h2><p class="meta">Delivered by email within minutes, redeemable at every café and online. Never expires.</p>
+<form id="gift-form"><div class="field"><label>Amount</label><select name="amount"><option value="10">$10 — a couple of coffees</option><option value="25" selected>$25 — the classic</option><option value="50">$50 — brunch for two</option><option value="100">$100 — the generous one</option></select></div>
+<div class="field"><label>Recipient name</label><input name="to" required placeholder="Who is it for?"></div>
+<button class="btn amber" type="submit">Add gift card to order</button></form></div></div>
+</div></section>
+
+<div id="site-footer"></div>
+<div class="modal" id="modal"><div class="box" id="modal-box"></div></div><div id="toast"></div>
+<script src="app.js"></script></body></html>

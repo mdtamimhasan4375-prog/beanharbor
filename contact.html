@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact & Catering — BeanHarbor</title><meta name="description" content="Contact BeanHarbor for catering, events, wholesale beans or feedback. Replies within one working day.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="contact">
+<div id="site-header"></div>
+
+<section class="pagehero"><div class="wrap"><span class="chip">Contact</span><h1 style="font-size:clamp(2rem,5vw,3.4rem)">Talk to the harbor.</h1>
+<div class="split" style="align-items:start"><form class="tile" id="contact-form">
+<div class="field"><label>Your name</label><input name="name" required placeholder="Full name"></div>
+<div class="field"><label>Email</label><input name="email" type="email" required placeholder="you@example.com"></div>
+<div class="field"><label>Topic</label><select name="topic"><option>General question</option><option>Catering & events</option><option>Wholesale beans</option><option>Feedback about a café</option><option>Careers</option></select></div>
+<div class="field"><label>Message</label><textarea name="message" rows="5" required placeholder="How can we help?"></textarea></div>
+<button class="btn" type="submit">Send message</button></form>
+<div><div class="tile"><h3>Head office & roastery</h3><p class="meta">9 Pier Walk, Harborfront<br>hello@beanharbor.coffee<br>+1 (555) 014-2900<br>Mon–Fri 8:00–17:00</p></div>
+<div class="tile mt"><h3>Catering</h3><p class="meta">Coffee carts, pastry platters and full brunch for 10–300 guests. Tastings are on us for events over 50.</p></div>
+<div class="tile mt"><h3>Wholesale</h3><p class="meta">Beans, training and equipment support for cafés, offices and restaurants. Minimum 5 kg per week.</p></div></div>
+</div></div></section>
+
+<div id="site-footer"></div>
+<div class="modal" id="modal"><div class="box" id="modal-box"></div></div><div id="toast"></div>
+<script src="app.js"></script></body></html>
